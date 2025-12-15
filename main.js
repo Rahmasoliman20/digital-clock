@@ -17,11 +17,23 @@ setInterval(function updateclock(){
     else{
         sec.innerHTML=s;
     }
+    if(time.getMinutes()<10){
+ min.innerHTML="0"+m;
+    }
+    else{
+        min.innerHTML=m;
+    }
+        if(time.getHours()<10){
+ hours.innerHTML="0"+h;
+    }
+    else{
+        hours.innerHTML=h;
+    }
 if(time.getHours()>12){
 hours.innerHTML=h-12;
 period.innerHTML="PM";
 }
-if (time.getHours<12){
+if (time.getHours()<12){
     period.innerHTML="AM";
     
 }
